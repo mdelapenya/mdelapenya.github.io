@@ -20,8 +20,29 @@ type Post struct {
 	URL         string   `json:"url"`
 	Date        string   `json:"date"`
 	Description string   `json:"description"`
-	Tags        []string `json:"tags"`
+	Tags        TagList  `json:"tags"`
 	Image       string   `json:"image"`
+}
+
+// TagList accepts either a JSON array of strings or a single string.
+type TagList []string
+
+func (t *TagList) UnmarshalJSON(b []byte) error {
+	var list []string
+	if err := json.Unmarshal(b, &list); err == nil {
+		*t = list
+		return nil
+	}
+	var single string
+	if err := json.Unmarshal(b, &single); err != nil {
+		return err
+	}
+	if single == "" {
+		*t = nil
+	} else {
+		*t = []string{single}
+	}
+	return nil
 }
 
 type BroadcastRequest struct {
