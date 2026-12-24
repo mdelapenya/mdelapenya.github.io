@@ -1,7 +1,6 @@
 ---
 title: "Who Are You Waiting For?"
 date: 2026-12-24 09:00:00 +0100
-draft: true
 description: "I stopped being the message bus between my coding agents. Then I became their scheduler."
 categories: [Technology, AI, Software Development]
 tags: ["coding-agents", "developer-experience", "multi-agent"]
