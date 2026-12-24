@@ -9,14 +9,14 @@ weight: 30
 translationKey: who-are-you-waiting-for
 showTableOfContents: true
 ai: true
-image: "/images/posts/2026-12-24-who-are-you-waiting-for/cover-v2.png"
+image: "/images/posts/2026-12-24-who-are-you-waiting-for/cover.png"
 related:
   - "/posts/2026-10-12-i-was-the-message-bus"
   - "/posts/2026-10-27-my-agents-sounded-right-not-like-me"
   - "/posts/2026-08-28-four-agents-four-machines-one-developer"
 ---
 
-![A blue gopher looks up at an alarm clock while two coding agents sleep through a pull request notification](/images/posts/2026-12-24-who-are-you-waiting-for/cover-v2.png)
+![A blue gopher looks up at an alarm clock while two coding agents sleep through a pull request notification](/images/posts/2026-12-24-who-are-you-waiting-for/cover.png)
 
 "Who are you waiting for?"
 
