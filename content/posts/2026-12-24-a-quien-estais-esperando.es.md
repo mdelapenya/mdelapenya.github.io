@@ -7,10 +7,10 @@ tags: ["coding-agents", "developer-experience", "multi-agent"]
 type: post
 weight: 30
 translationKey: who-are-you-waiting-for
-translatedFrom: 01db28b
+translatedFrom: 47b394e
 ---
 
-![Un gopher azul mira el despertador mientras dos agentes duermen sin enterarse de la notificación de GitHub](/images/posts/2026-12-24-who-are-you-waiting-for/cover-v2.png)
+![Un gopher azul mira el despertador mientras dos agentes duermen sin enterarse de la notificación de GitHub](/images/posts/2026-12-24-who-are-you-waiting-for/cover.png)
 
 "¿A quién estáis esperando?"
 
