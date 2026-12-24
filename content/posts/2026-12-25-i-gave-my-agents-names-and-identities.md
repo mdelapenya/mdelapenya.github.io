@@ -17,7 +17,7 @@ related:
   - "/posts/2026-10-12-i-was-the-message-bus"
 ---
 
-![A blue gopher holding a mug looks up at two robot ID badges labelled Urania and Asteria](/images/posts/2026-12-25-i-gave-my-agents-names-and-identities/cover.png)
+![A blue gopher with a mug looks up at five portraits labelled Urania, Asteria, Orión, Vega and Selene](/images/posts/2026-12-25-i-gave-my-agents-names-and-identities/cover.png)
 
 How would you translate *yo mismo* into English? *Myself*. And *yo misma*? *Myself* again.
 
