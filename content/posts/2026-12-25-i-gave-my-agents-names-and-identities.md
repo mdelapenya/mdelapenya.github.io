@@ -6,7 +6,6 @@ categories: [Technology, AI, Software Development]
 tags: ["coding-agents", "developer-experience", "multi-agent", "github-apps"]
 type: post
 weight: 30
-draft: true
 translationKey: i-gave-my-agents-names-and-identities
 showTableOfContents: true
 ai: true
