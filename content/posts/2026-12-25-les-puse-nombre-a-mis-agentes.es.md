@@ -6,9 +6,8 @@ categories: [Technology, AI, Software Development]
 tags: ["coding-agents", "developer-experience", "multi-agent", "github-apps"]
 type: post
 weight: 30
-draft: true
 translationKey: i-gave-my-agents-names-and-identities
-translatedFrom: 7573073
+translatedFrom: 53defa9
 ---
 
 ![Un gopher azul con una taza mira los retratos de Urania, Asteria, Orión, Vega y Selene, cada uno con su nombre](/images/posts/2026-12-25-i-gave-my-agents-names-and-identities/cover.png)
